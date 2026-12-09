@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <title>Gravasi</title>
+  <defs>
+    <radialGradient id="bg" cx="30%" cy="25%" r="80%"><stop offset="0" stop-color="#2b2e35"/><stop offset=".7" stop-color="#121317"/></radialGradient>
+    <linearGradient id="s" gradientUnits="userSpaceOnUse" x1="30" y1="20" x2="170" y2="180"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#c9ccd1"/><stop offset="1" stop-color="#8e9298"/></linearGradient>
+    <mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="200" height="200"><rect width="200" height="200" fill="#fff"/><path d="M173.54,38.29 A96,28 -40 0 1 26.46,161.71" fill="none" stroke="#000" stroke-width="10"/></mask>
+  </defs>
+  <circle cx="100" cy="100" r="100" fill="url(#bg)"/>
+  <g transform="translate(100 100) scale(.74) translate(-100 -100)">
+    <g fill="none" stroke="url(#s)">
+      <path d="M26.46,161.71 A96,28 -40 0 1 173.54,38.29" stroke-width="5"/>
+      <path d="M141.14,50.97 A64,64 0 1 0 164,100 L106,100" stroke-width="17" mask="url(#m)"/>
+      <path d="M173.54,38.29 A96,28 -40 0 1 26.46,161.71" stroke-width="5"/>
+    </g>
+    <circle cx="164.9" cy="36.1" r="8" fill="url(#s)"/>
+  </g>
+</svg>
