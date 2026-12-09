@@ -16,7 +16,7 @@
 }
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{font-family:var(--body);background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{font-family:var(--body);background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased;overflow-x:hidden;overflow-x:clip}
 h1,h2,h3,.display{font-family:var(--display);letter-spacing:-.025em}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
@@ -44,6 +44,11 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
 /* Scroll reveal: one recipe (motion-rise), stagger via --i. Only when JS runs. */
 .js .reveal{opacity:0;transform:translateY(22px);transition:opacity var(--dur-rise) var(--ease-enter),transform var(--dur-rise) var(--ease-enter);transition-delay:calc(var(--i,0) * 70ms)}
 .js .reveal.in{opacity:1;transform:none}
+
+/* Page change: one soft cross-fade between pages (browser view transitions; older browsers just change page). */
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:260ms;animation-timing-function:var(--ease-standard)}
+@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
 
 /* Sections */
 section{padding-top:120px}
@@ -77,7 +82,7 @@ footer{border-top:1px solid var(--line);margin-top:96px;padding:40px 0 48px;font
 .foot .legal a:hover,.foot .legal a[aria-current]{color:var(--text)}
 
 /* ---------- Home: night hero ---------- */
-.night{position:relative;overflow:hidden;background:radial-gradient(1400px 700px at 50% 0%,#141821 0%,#0b0d12 55%,#07080b 100%);color:#fff7ef}
+.night{position:relative;overflow:hidden;overflow:clip;background:radial-gradient(1400px 700px at 50% 0%,#141821 0%,#0b0d12 55%,#07080b 100%);color:#fff7ef}
 #sky{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .galaxy{position:absolute;width:520px;height:220px;left:-60px;top:120px;border-radius:50%;background:radial-gradient(ellipse at center,rgb(206 213 226 / .16),rgb(156 230 207 / .06) 40%,transparent 70%);filter:blur(18px);transform:rotate(-18deg);animation:gal 60s linear infinite alternate}
 @keyframes gal{to{transform:rotate(-8deg) translateX(40px)}}
