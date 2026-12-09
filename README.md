@@ -18,7 +18,7 @@ Preview locally: `python3 -m http.server 8765` in this folder, then open http://
 
 1. Put the registered office address and CIN in place of "Address as on our Certificate of Incorporation" (in `index.html`, `contact.html` and the legal pages; search for "Certificate of Incorporation").
 2. Ask the CA to confirm "Gravasi Private Limited" wording, and get a lawyer to read the four legal pages.
-3. Remove the `<meta name="robots" content="noindex,nofollow">` line from every page and replace `robots.txt` with:
+3. (Done 9 Dec 2026: search engines allowed.) Remove the `<meta name="robots" content="noindex,nofollow">` line from every page and replace `robots.txt` with:
    ```
    User-agent: *
    Allow: /

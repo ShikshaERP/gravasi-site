@@ -1,4 +1,3 @@
-# Pre-launch: nothing is indexed until Gravasi Private Limited is incorporated.
-# At launch replace with:  User-agent: *  /  Allow: /  /  Sitemap: https://gravasi.com/sitemap.xml
 User-agent: *
-Disallow: /
+Allow: /
+Sitemap: https://gravasi.com/sitemap.xml
