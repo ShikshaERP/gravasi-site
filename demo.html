@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book a free demo · Gravasi School ERP</title>
+<meta name="description" content="Book a free 30-minute video demo of School ERP by Gravasi. Pick a day and time, and see admissions, fees, attendance, exams and the parent app working.">
+<link rel="canonical" href="https://gravasi.com/demo">
+<meta name="theme-color" content="#07080b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gravasi">
+<meta property="og:title" content="Book a free demo · Gravasi School ERP">
+<meta property="og:description" content="Book a free 30-minute video demo of School ERP by Gravasi. Pick a day and time, and see admissions, fees, attendance, exams and the parent app working.">
+<meta property="og:url" content="https://gravasi.com/demo">
+<meta property="og:image" content="https://gravasi.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Sora:wght@500;600;700&amp;family=Michroma&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.add('js');try{document.documentElement.dataset.theme=new URLSearchParams(location.search).get('theme')||localStorage.getItem('gravasi-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}</script>
+</head>
+<body class="page-demo">
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="silv" gradientUnits="userSpaceOnUse" x1="30" y1="20" x2="170" y2="180"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#c9ccd1"/><stop offset="1" stop-color="#8e9298"/></linearGradient>
+  <mask id="gm" maskUnits="userSpaceOnUse" x="0" y="0" width="200" height="200"><rect width="200" height="200" fill="#fff"/><path d="M173.54,38.29 A96,28 -40 0 1 26.46,161.71" fill="none" stroke="#000" stroke-width="10"/></mask>
+  <g id="gbody" fill="none" stroke="url(#silv)"><path d="M26.46,161.71 A96,28 -40 0 1 173.54,38.29" stroke-width="2.4"/><path d="M141.14,50.97 A64,64 0 1 0 164,100 L106,100" stroke-width="13" mask="url(#gm)"/><path d="M173.54,38.29 A96,28 -40 0 1 26.46,161.71" stroke-width="2.4"/></g>
+  <symbol id="gsym" viewBox="0 0 200 200"><use href="#gbody"/><circle cx="164.9" cy="36.1" r="6.2" fill="url(#silv)"/></symbol>
+</defs></svg>
+<header class="lbar"><div class="bar">
+  <a class="brand" href="index.html" aria-label="Gravasi home"><span class="badge"><svg aria-hidden="true"><use href="#gsym"/></svg></span><span class="word">GRAVASI</span></a>
+  <nav class="links" aria-label="Main"><a href="index.html#products">Products</a><a href="index.html#school-erp">School ERP</a><a href="index.html#trust">Trust</a><a href="contact.html">Contact</a></nav>
+  <span class="sp"></span>
+  <button class="icon-btn" type="button" data-theme-btn aria-label="Dark mode"></button>
+  <a class="btn btn-primary btn-login" href="https://school.gravasi.com" data-login>Login</a>
+</div></header>
+<main id="main" class="wrap demo">
+  <div class="demo-copy">
+    <div class="eyebrow">Free demo</div>
+    <h1 class="sec-h">See it with your own school.</h1>
+    <p class="sec-p">A 30-minute video call. We open a running school and show you the parts you care about.</p>
+    <video class="film" controls playsinline preload="none" poster="assets/film-poster.jpg" aria-label="School ERP film, 2 minutes 56 seconds, with a voice-over and on-screen words"><source src="assets/film.mp4" type="video/mp4"></video>
+    <ul class="demo-list">
+      <li>Admissions, fees, attendance, exams, transport and salaries</li>
+      <li>The parent app and the teacher app</li>
+      <li>How your students and staff lists are brought in</li>
+    </ul>
+  </div>
+  <form class="demo-form" name="demo" method="POST" action="/demo" data-netlify="true" netlify-honeypot="website" novalidate>
+    <input type="hidden" name="form-name" value="demo"><p hidden><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></p>
+    <h2>Pick a time</h2>
+    <fieldset><legend>Day</legend><div class="days" id="days"></div></fieldset>
+    <fieldset><legend>Time <span id="zone"></span></legend><div class="times" id="times"></div></fieldset>
+    <noscript><label class="f">Day and time that suit you<input name="slot_text" required></label></noscript>
+    <h2>About your school</h2>
+    <div class="two">
+      <label class="f">Your name<input name="name" autocomplete="name" required maxlength="80"></label>
+      <label class="f">Your role<select name="role" required><option value="">Choose</option><option>Owner or trustee</option><option>Principal</option><option>Administrator</option><option>Teacher</option><option>Other</option></select></label>
+      <label class="f wide">School name<input name="school" autocomplete="organization" required maxlength="120"></label>
+      <label class="f">City and country<input name="city" autocomplete="address-level2" required maxlength="80"></label>
+      <label class="f">Number of students<select name="students" required><option value="">Choose</option><option>Under 500</option><option>500 to 1,000</option><option>1,001 to 2,500</option><option>More than 2,500</option></select></label>
+      <label class="f">Work email<input name="email" type="email" autocomplete="email" required maxlength="120"></label>
+      <div class="f"><label for="phone">Mobile number</label>
+        <div class="tel"><span class="dial"><span id="dial" aria-hidden="true">🇮🇳 +91</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><select id="country" name="country" aria-label="Country code"><option value="IN91">India +91</option></select></span>
+        <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" required maxlength="20"></div></div>
+      <label class="f wide">What should we show you first? (optional)<textarea name="note" rows="2" maxlength="500"></textarea></label>
+    </div>
+    <input type="hidden" name="slot"><input type="hidden" name="slot_visitor">
+    <p class="err" id="err" role="alert" hidden></p>
+    <button class="btn btn-primary" type="submit">Book my demo</button>
+    <p class="fine">We use these details only to arrange your demo. <a href="privacy.html">Privacy Policy</a></p>
+  </form>
+  <div class="demo-done" id="done" tabindex="-1" hidden><div class="eyebrow">Request sent</div><h2 class="sec-h">Thank you. We have your time.</h2><p class="sec-p" id="done-text"></p></div>
+</main>
+<footer><div class="wrap foot">
+  <div class="co"><a class="brand" href="index.html" aria-label="Gravasi home"><span class="badge"><svg aria-hidden="true"><use href="#gsym"/></svg></span><span class="word">GRAVASI</span></a><b>Gravasi Private Limited</b><br>© 2026 Gravasi Private Limited. All rights reserved.</div>
+  <nav class="legal" aria-label="Legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="refund.html">Refund Policy</a><a href="data-deletion.html">Data Deletion</a><a href="contact.html">Contact</a></nav>
+</div></footer>
+<script src="assets/site.js"></script>
+<script src="assets/demo.js"></script>
+</body>
+</html>

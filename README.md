@@ -7,6 +7,7 @@ Built from the approved Style A mock (9 Dec 2026).
 |---|---|
 | `index.html` | Home: night hero, solar system with the particle sun, School ERP services, devices, trust, contact |
 | `privacy.html`, `terms.html`, `refund.html`, `data-deletion.html`, `contact.html` | Pages Meta, Cashfree and the app stores ask for |
+| `demo.html`, `assets/demo.js` | Book a demo: day, time in the visitor's own time zone, school details. Goes to Netlify Forms as "demo" |
 | `assets/site.css` | All styles (light + dark, phone / tablet / desktop, reduced motion) |
 | `assets/site.js` | Theme, scroll reveal, Login (every page) |
 | `assets/particles.js`, `assets/home.js` | Home page motion |
