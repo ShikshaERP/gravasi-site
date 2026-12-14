@@ -27,6 +27,8 @@ Preview locally: `python3 -m http.server 8765` in this folder, then open http://
    ```
 4. When Open Gate is live: set `OPEN_GATE_LIVE = true` at the top of `assets/site.js`. Login then asks for the product (and remembers the last one); the Open Gate card shows "Live" and "Sign in".
 
+5. When `school.gravasi.com` is live: bring back Login and Sign in by reverting the commit "hide Login until School ERP is hosted" (14 Dec 2026).
+
 ## Deploy (recommended: Cloudflare Pages, free)
 
 Not set up yet; needs the owner's OK.
