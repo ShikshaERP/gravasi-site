@@ -337,6 +337,7 @@ a[href^="tel:"]{white-space:nowrap}
 .demo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;padding-top:64px;align-items:start}
 .demo .sec-h{font-size:48px}
 .film{display:block;width:100%;aspect-ratio:16/9;border-radius:22px;background:#07080b;margin-top:32px}
+.film:not(:fullscreen){clip-path:inset(0 round 22px)} /* Safari leaves its controls square at the corners */
 .demo-list{margin-top:26px;padding-left:20px;display:grid;gap:8px;color:var(--muted);line-height:1.5}
 .demo-form,.demo-done{padding:32px;border-radius:26px;background:var(--card);border:1px solid var(--line)}
 .demo-form h2{font-size:20px}.demo-form h2:not(:first-of-type){margin-top:30px}
