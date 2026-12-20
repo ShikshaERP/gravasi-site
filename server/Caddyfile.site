@@ -11,8 +11,10 @@ gravasi.com {
 		Referrer-Policy strict-origin-when-cross-origin
 		-Server
 	}
-	@hidden path /.git* /server/* /README.md
-	respond @hidden 404
+	@hidden path /.git /.git/* /.gitignore /server /server/* /README.md
+	handle @hidden {
+		respond 404
+	}
 	@form {
 		method POST
 		path /demo /demo/
