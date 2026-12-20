@@ -1,0 +1,11 @@
+#!/bin/sh
+# Cron, every 2 minutes: bring /srv/gravasi-site to origin/main; restart the form service if its code changed.
+set -eu
+cd /srv/gravasi-site
+old=$(git rev-parse HEAD)
+git fetch -q origin main
+git reset -q --hard origin/main
+new=$(git rev-parse HEAD)
+[ "$old" = "$new" ] && exit 0
+echo "$(date -u +%FT%TZ) $old -> $new"
+git diff --quiet "$old" "$new" -- server/forms.py || systemctl restart gravasi-forms

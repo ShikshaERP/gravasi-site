@@ -1,0 +1,20 @@
+[Unit]
+Description=gravasi.com demo booking form
+After=network-online.target
+
+[Service]
+ExecStart=/usr/bin/python3 /srv/gravasi-site/server/forms.py
+EnvironmentFile=-/etc/gravasi-forms/smtp.env
+Environment=TZ=Asia/Kolkata
+DynamicUser=yes
+StateDirectory=gravasi-forms
+StateDirectoryMode=0700
+UMask=0077
+Restart=always
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target

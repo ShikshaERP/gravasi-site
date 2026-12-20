@@ -1,0 +1,33 @@
+# gravasi.com — static site from /srv/gravasi-site (git pull every 2 min), booking form on :46040
+www.gravasi.com {
+	redir https://gravasi.com{uri} permanent
+}
+gravasi.com {
+	root * /srv/gravasi-site
+	encode zstd gzip
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		-Server
+	}
+	@hidden path /.git* /server/* /README.md
+	respond @hidden 404
+	@form {
+		method POST
+		path /demo /demo/
+	}
+	handle @form {
+		request_body {
+			max_size 8KB
+		}
+		reverse_proxy 127.0.0.1:46040
+	}
+	handle {
+		@assets path /assets/* /*.png /*.ico /*.svg
+		header @assets Cache-Control "public, max-age=3600"
+		try_files {path} {path}.html {path}/index.html
+		file_server
+	}
+	import edgelog
+}
