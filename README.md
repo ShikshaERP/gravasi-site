@@ -8,7 +8,7 @@ Built from the approved Style A mock (9 Dec 2026).
 | `index.html` | Home: night hero, solar system with the particle sun, School ERP services, devices, trust, contact |
 | `privacy.html`, `terms.html`, `refund.html`, `data-deletion.html`, `contact.html` | Pages Meta, Cashfree and the app stores ask for |
 | `demo.html`, `assets/demo.js` | Book a demo: day, time in the visitor's own time zone, school details. Posts to `/demo` → `server/forms.py` |
-| `school-erp.html`, `school-admission-software.html`, `school-fee-management-software.html`, `school-attendance-system.html`, `school-transport-software.html`, `report-card-software.html`, `how-to-choose-a-school-erp.html`, `school-erp-compliance-india.html` | Search pages: one real question each, with structured data. Every claim must be true in the product. A new page also goes into `sitemap.xml` and the footer |
+| `school-erp.html`, `school-admission-software.html`, `school-fee-management-software.html`, `school-attendance-system.html`, `school-transport-software.html`, `report-card-software.html`, `how-to-choose-a-school-erp.html`, `school-compliance.html`, `school-erp-compliance-india.html` | Search pages: one real question each, with structured data. Every claim must be true in the product. A new page also goes into `sitemap.xml` and the footer |
 | `assets/site.css` | All styles (light + dark, phone / tablet / desktop, reduced motion) |
 | `assets/site.js` | Theme, scroll reveal, Login (every page) |
 | `assets/particles.js`, `assets/home.js` | Home page motion |
