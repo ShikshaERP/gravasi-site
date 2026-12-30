@@ -60,7 +60,7 @@ form.addEventListener('submit', async e => {
     form.hidden = true; $('#done').hidden = false; $('#done').focus();
   } catch {
     btn.disabled = false; btn.textContent = 'Book my demo';
-    fail('This did not send. Try again, or email rajan.bohra@gravasi.com.');
+    fail('This did not send. Try again, or email contact@gravasi.com.');
   }
 });
 })();
