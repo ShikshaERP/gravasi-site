@@ -18,7 +18,7 @@ Preview locally: `python3 server/preview.py`, then open http://127.0.0.1:8765/ (
 
 ## Before going live (after incorporation)
 
-1. Put the registered office address and CIN in place of "Address as on our Certificate of Incorporation" (in `index.html`, `contact.html` and the legal pages; search for "Certificate of Incorporation").
+1. (Address done 1 Jan 2027, as on the D&B record.) Add the CIN next to the registered office address (in `index.html`, `contact.html` and the legal pages; search for "Shyam Bunglows").
 2. Ask the CA to confirm "Gravasi Private Limited" wording, and get a lawyer to read the four legal pages.
 3. (Done 9 Dec 2026: search engines allowed.) Remove the `<meta name="robots" content="noindex,nofollow">` line from every page and replace `robots.txt` with:
    ```
